@@ -1,0 +1,12 @@
+name: krishna first workflow
+on: 
+ push: 
+  branches: [ main ]
+jobs:
+  myfirstjob:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Gretting
+       run: echo "hello from github action"
+       
